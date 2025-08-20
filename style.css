@@ -1,0 +1,983 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Work+Sans:ital@0;1&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Work+Sans:ital,wght@0,600;1,600&display=swap');
+
+
+body{
+    background-color: #2B2B2B;
+}
+
+.space-mono-regular {
+    font-family: "Space Mono", monospace;
+    font-weight: 400;
+    font-style: normal;
+}
+.space-mono-bold {
+    font-family: "Space Mono", monospace;
+    font-weight: 700;
+    font-style: normal;
+}
+.work-sans-semibold {
+    font-family: "Work Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 600;
+    font-style: normal;
+}
+.work-sans-regular {
+    font-family: "Work Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+}
+
+/* -----------HEADER------------ */
+
+.header {
+    margin: 20px auto;
+    width: 1280px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.header__left {
+    display: flex;
+    align-items: center;
+
+    font-family: "Space Mono";
+    font-weight: 700;
+    font-size: 20px;
+    color: #fff;
+}
+.logo {
+    padding-right: 18px;
+}
+.nft {
+}
+.header__right {
+    display: flex;
+    padding-right: 35px;
+    align-items: center;
+}
+.header__right-nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.nav__text {
+    padding-right: 20px;
+    font-family: "Work Sans";
+    font-size: 16px;
+    font-weight: 600;
+    color: #fff;
+    scale: 1;
+    cursor: pointer;
+    transition: color 0.3s ease;
+}
+.nav__text:hover{
+    color: #ffffffc9;
+    transform: scale(1.02);
+}
+
+.header__right-btn {
+    display: flex;
+    align-items: center;
+    padding-left: 30px;
+    width: 152px;
+    height: 69px;
+    background-color: #A259FF;
+    border-radius: 20px;
+
+    scale: 1;
+    transition: transform 0.2s ease, background-color 0.3s ease;
+    cursor: pointer;
+}
+.header__right-btn:hover{
+    transform: scale(1.03);
+    background-color: #a159ffd1;
+}
+
+.btn-img {
+    padding-right: 10px;
+}
+.btn-text {
+    font-family: "Work Sans";
+    font-size: 16px;
+    font-weight: 600;
+    color: #fff;
+}
+
+/* -----------WELCOME------------ */
+
+    .welcome {
+        min-height: 100vh;
+    }
+    .container {
+        margin: 80px 115px;
+
+    }
+    .welcome__content{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+    .introduction {
+        max-width: 510px;
+
+    }
+    .introduction__title {
+        font-family: "Work Sans";
+        font-size: 67px;
+        font-weight: 600;
+        color: #fff;
+    }
+    .introduction__text {
+        padding-top: 20px;
+        font-family: "Work Sans";
+        font-size: 22px;
+        font-weight: 400;
+        color: #fff;
+        line-height: 1.4;
+        padding-bottom: 30px;
+    }
+
+    /* -----------BTN------------ */
+
+.btn, .creators__btn, .see__btn, .auction__btn, .join__button-short {
+        align-items: center;
+        display: flex;
+        width: 220px;
+        height: 60px;
+        border-radius: 20px;
+        padding: 20px 50px;
+        background-color: #A259FF;
+        color: #fff;
+
+        scale: 1;
+        transition: transform 0.2s ease, background-color 0.3s ease;
+        cursor: pointer;
+}
+
+.btn:hover{
+        transform: scale(1.03);
+        background-color: #a159ffd1;
+}
+
+.join__button-short:hover{
+        transform: scale(1.02);
+        background-color: #A259FF;
+}
+
+.creators__btn, .see__btn{
+    background-color: transparent;
+    border: 2px solid #A259FF;
+    padding: 20px 34px;
+}
+
+.auction__btn{
+    background-color: #fff;
+    color: #2B2B2B;
+    padding: 20px 34px;
+}
+
+.see__btn{
+    padding: 20px 64px;
+}
+
+.auction__btn{
+    padding: 20px 54px;
+}
+
+.creators__btn:hover{
+        transform: scale(1.03);
+        background-color: #a159ffd1;
+}
+
+.see__btn:hover{
+        transform: scale(1.03);
+        background-color: #a159ffd1;
+}
+
+.auction__btn:hover{
+        transform: scale(1.03);
+}
+
+.img__icon1, .creators__btn-img, .see__btn-img {
+        padding-right: 6px;
+}
+.see__btn-img, .auction__btn-img{
+    padding-right: 13px;
+}
+
+.btn-text1, .auction__btn-text {
+        font-family: "Work Sans";
+        font-weight: 600;
+        font-size: 16px;
+        color: #fff;
+        z-index: 1;
+}
+.auction__btn-text{
+    color: #2B2B2B;
+}
+
+  /* ----------------------- */
+
+.cage__items {
+        padding-top: 30px;
+        display: flex;
+        justify-content: space-between;
+    }
+.item {
+    }
+.item__title {
+        font-family: "Space Mono";
+        font-weight: 700;
+        font-size: 28px;
+        color: #fff;
+    }
+.item__text {
+        display: block;
+        font-family: "Work Sans";
+        font-weight: 400;
+        font-size: 24px;
+        color: #fff;
+    }
+.demostration {
+    }
+.demo__card {
+        width: 510px;
+        height: 500px;
+        background-color: #3B3B3B;
+        overflow: hidden;
+        border-radius: 21px;
+        width: fit-content;
+
+    }
+.card__img {
+        display: block;
+        overflow: hidden;
+        object-fit: cover;
+    }
+.udercard-wrepper {
+        padding: 22px 20px;
+    }
+.card__title {
+        font-family: "Work Sans";
+        font-weight: 600;
+        font-size: 22px;
+        color: #fff;
+        padding-bottom: 10px;
+
+    }
+.avatar {
+        display: flex;
+    }
+.avatar__photo {
+        padding-right: 12px;
+    }
+.avatar__name {
+        font-family: "Work Sans";
+        font-weight: 400;
+        font-size: 16px;
+        color: #fff;
+}
+
+
+    /* -----------COLLECTION------------ */
+
+.collection {
+}
+.container {
+
+}
+.collection__text {
+    padding-bottom: 60px;
+}
+.collection__text-title {
+        font-family: "Work Sans";
+        font-weight: 600;
+        font-size: 38px;
+        line-height: 1.4;
+        color: #fff;
+
+}
+.collection__text-subtitle {
+        font-family: "Work Sans";
+        font-weight: 400;
+        font-size: 22px;
+        text-transform: capitalize;
+        color: #fff;
+}
+
+.collection__works {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.work__item {
+    width: fit-content;
+}
+.work__main-img {
+    border-radius: 21px;
+}
+.avatars__item {
+    padding-top: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.avatar__item {
+}
+.block__item {
+    width: 100px;
+    height: 100px;
+    border-radius: 20px;
+    background-color: #A259FF;
+    padding: 32px 15px;
+
+    cursor: pointer;
+    scale: 1;
+    transition: transform 0.3s ease, background-color 0.2s ease;
+}
+.block__item:hover{
+    transform: scale(1.03);
+    background-color:#a159ffd1;
+}
+
+.block__item-text {
+        font-family: "Space Mono";
+        font-weight: 700;
+        font-size: 22px;
+        color: #fff;
+}
+.work__class {
+    padding-top: 15px;
+}
+.work__class-title {
+        font-family: "Work Sans";
+        font-weight: 600;
+        font-size: 22px;
+        color: #fff;
+}
+.work__class-avatar {
+    padding-top: 15px;
+}
+.work__avatar-img {
+    margin-right: 12px;
+}
+.work__avatar-name {
+        font-family: "Work Sans";
+        font-weight: 400;
+        font-size: 16px;
+        color: #fff;
+}
+
+ /* -----------CREATORS------------ */
+
+.creators {
+}
+.container {
+}
+.creators__header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 60px;
+}
+.creators__text {
+}
+.creators__text-title {
+        font-family: "Work Sans";
+        font-weight: 600;
+        font-size: 38px;
+        color: #fff;
+        padding-bottom: 10px;
+}
+.creators__text-subtitle {
+        font-family: "Work Sans";
+        font-weight: 400;
+        font-size: 22px;
+        text-transform: capitalize;
+        line-height: 1.4;
+        color: #fff;
+}
+
+.creators__wrapper{
+
+}
+
+.creators__profiles-1line, .creators__profiles-2line, .creators__profiles-3line {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 30px;
+}
+
+.profil {
+    position: relative;
+    width: 240px;
+    height: 240px;
+    background-color: #3B3B3B;
+    border-radius: 20px;
+
+
+}
+.profil__numner {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background-color: #2B2B2B;
+    
+}
+.number {
+    position: absolute;
+    top: 2px;
+    left: 10px;
+    text-align: center;
+    font-family: "Space Mono";
+    font-weight: 400;
+    font-size: 16px;
+    color: #858584;
+}
+
+.number__big{
+    position: absolute;
+    top: 2px;
+    left: 5px;
+    text-align: center;
+    font-family: "Space Mono";
+    font-weight: 400;
+    font-size: 16px;
+    color: #858584;
+}
+
+.profil__img {
+    padding-top: 20px;
+    display: block;
+    margin: 0 auto; /*відцентровує тільки по горизонталі*/
+}
+.profil__title {
+    text-transform: capitalize;
+    font-family: "Work Sans";
+    font-weight: 600;
+    font-size: 22px;
+    color: #fff;
+    padding-top: 20px;
+    padding-bottom: 5px;
+    text-align: center;
+}
+.profil__text {
+    text-align: center;
+}
+.profil__text-transparent {
+    font-family: "Work Sans";
+    font-weight: 400;
+    font-size: 16px;
+    padding-top: 5px;
+    color: #858584;
+    padding-right: 7px;
+}
+.profil__text-visible {
+    font-family: "Space Mono";
+    font-weight: 400;
+    font-size: 16px;
+    padding-top: 5px;
+    color: #fff;
+}
+
+ /* -----------CATEGORIES------------ */
+
+.categories {
+}
+.container {
+}
+.categories__title {
+    padding-top: 100px;
+    padding-bottom: 60px;
+    font-family: "Work Sans";
+    font-weight: 600;
+    font-size: 38px;
+    color: #fff;
+}
+.facilities {
+}
+.facilities__row1 {
+    display: flex;
+    justify-content: space-between;
+}
+.facilities__item {
+    overflow: hidden;
+    position: relative;
+    width: 240px;
+    height: 320px;
+    background-color: #3B3B3B;
+    border-radius: 20px;
+    transition: opacity 0.3s ease;
+}
+.img__blur {
+    object-fit: cover;
+    transition: filter 0.3s ease;
+    border-radius: 21px;   
+}
+.img__blur:hover{
+    filter: blur(5px);
+}
+.icon__onblur {
+    position: absolute;
+    top: 70px;
+    left: 70px;
+    right: 70px;
+    bottom: 70px;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.icon__onblur:hover{
+    opacity: 1;
+}
+
+.facilities__item{
+    opacity: 1;
+}
+
+.facilities__subtitle {
+    font-family: "Work Sans";
+    font-weight: 600;
+    font-size: 22px;
+    color: #fff;
+    padding: 20px 30px;
+    text-align: center;
+}
+.facilities__row2 {
+    display: flex;
+    justify-content: space-between;
+    padding-top: 30px;
+}
+
+
+ /* -----------NFT------------ */
+
+.nft {
+}
+.container {
+}
+
+.creators__header{
+}
+
+.creators__text {
+}
+.creators__text-title {
+}
+.creators__text-subtitle {
+}
+
+.nft__items {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.nft__item {
+    width: 330px;
+    height: 470px;
+    background-color: #3B3B3B;
+    border-radius: 29px;
+}
+.nft__img {
+    border-radius: 21px;
+}
+.nft__content {
+}
+.nft__content-top {
+    padding: 20px 30px;
+}
+.nft__content-title {
+    font-family: "Work Sans";
+    font-weight: 600;
+    font-size: 22px;
+    color: #fff;
+    padding-bottom: 8px;
+}
+.nft__content-text {
+    font-family: "Space Mono";
+    font-weight: 400;
+    font-size: 16px;
+    color: #fff;
+}
+.content__top-avatar {
+}
+.top__avatar-name {
+}
+.nft__content-bottom, .nft__content-bottom2, .nft__content-bottom3 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0px 30px;
+}
+.content__bottom-right {
+}
+.bottom__right-nameprice, .bottom__left-nameprice {
+    font-family: "Space Mono";
+    font-weight: 400;
+    font-size: 14px;
+    color: #858584;
+    padding-bottom: 8px;
+}
+.bottom__right-price, .bottom__left-price {
+    font-family: "Space Mono";
+    font-weight: 400;
+    font-size: 16px;
+    color: #fff;
+}
+
+ /* -----------AUCTION------------ */
+
+.auction {
+    position: relative;
+    display: flex;
+    padding-bottom: 80px;
+}
+.auction__bg {
+    position: absolute;
+    width: 100%;
+    object-fit: cover;
+    z-index: 1;
+}
+.auction  .container {
+    display: flex;
+    position: relative;
+    justify-content: space-between;
+    align-items: flex-end;
+    width: 100%;
+    z-index: 2;
+}
+
+.auction__block1 {
+    margin-top: 365px;
+
+}
+.avatar__wrapper {
+    align-items: center;
+    text-align: center;
+    width: 150px;
+    height: 45px;
+    background-color: #3B3B3B;
+    border-radius: 20px;
+    padding: 10px 20px;
+}
+.avatar__wrapper-img {
+}
+.avatar__wrapper-name {
+    padding-left: 5px;
+    padding-top: 2px;
+    font-family: "Work Sans";
+    font-weight: 400;
+    font-size: 16px;
+    color: #fff;
+}
+.auction__title {
+    font-family: "Work Sans";
+    font-weight: 600;
+    font-size: 51px;
+    color: #fff;
+    padding-top: 30px;
+    padding-bottom: 30px;
+}
+.auction__block2 {
+
+}
+.block2__content {
+    width: 300px;
+    height: 150px;
+    background-color: rgba(59, 59, 59, 0.5);
+    border-radius: 20px;
+}
+.block2__content-title {
+    padding-top: 27px;
+    padding-left: 30px;
+    font-family: "Space Mono";
+    font-weight: 400;
+    font-size: 12px;
+    color: #fff;
+}
+.block2__timer-numbers {
+    display: flex;
+    font-family: "Space Mono";
+    font-weight: 700;
+    font-size: 38px;
+    justify-content: center;
+    gap: 10px;
+    color: #fff;
+}
+.timer__block-num {
+}
+.timer__element {
+}
+.block2__timer-HMS {
+    display: flex;
+    justify-content: center;
+    gap: 37px;
+    color: #fff;
+}
+.timer__block-m {
+}
+
+ /* -----------TUTORIAL------------ */
+
+.tutorial {
+}
+.container {
+}
+.tutorial__header {
+}
+.tutorial__header-text {
+    padding-bottom: 50px;
+}
+.tutorial__header-title {
+    font-family: "Work Sans";
+    font-weight: 600;
+    font-size: 38px;
+    color: #fff;
+    padding-bottom: 10px;
+}
+.tutorial__header-subtitle {
+    font-family: "Work Sans";
+    font-weight: 400;
+    font-size: 22px;
+    text-transform: capitalize;
+    color: #fff;
+}
+.tutorial__content {
+}
+.tutorial__items {
+    display: flex;
+    justify-content: space-between;
+    text-align: center;
+    align-items: center;
+
+}
+.tutorial__item {
+    width: 330px;
+    height: 440px;
+    background-color: #3B3B3B;
+    border-radius: 20px;
+}
+.tutorial__item-img {
+    padding-top: 20px;
+}
+.tutorial__item-text {
+    padding: 25px;
+}
+.tutorial__item-title {
+    font-family: "Work Sans";
+    font-weight: 600;
+    font-size: 22px;
+    color: #fff;
+    padding-bottom: 10px;
+}
+.tutorial__item-subtitle {
+    font-family: "Work Sans";
+    font-weight: 400;
+    font-size: 16px;
+    color: #fff;
+}
+
+/* -----------JOIN------------ */
+
+.join {
+}
+.container {
+}
+.join__wrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 60px;
+    height: 430px;
+    background-color: #3B3B3B;
+    border-radius: 20px;
+}
+.join__img {
+}
+.join__img-img {
+    border-radius: 21px;
+}
+.join__content-left {
+}
+.join__text {
+}
+.join__text-title {
+    font-family: "Work Sans";
+    font-weight: 600;
+    font-size: 38px;
+    text-transform: capitalize;
+    color: #fff;
+    padding-bottom: 10px;
+}
+.join__text-subtitle {
+    font-family: "Work Sans";
+    font-weight: 400;
+    font-size: 22px;
+    text-transform: capitalize;
+    line-height: 1.4;
+    color: #fff;
+}
+.join__connect {
+    display: flex;
+    align-items: center;
+    padding-top: 40px;
+}
+.join__connect-email{
+    width: 425px;
+    height: 56px;
+    background-color: #fff;
+    border-radius: 20px;
+    padding-left: 20px;
+}
+input::placeholder{
+    color: #2B2B2B;
+    padding-left: 30px;
+    opacity: 0.4;
+}
+
+.join__button-short {
+    width: 210px;
+    height: 60px;
+    background-color: #A259FF;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-left: -120px;
+    cursor: pointer;
+}
+.join__button-img {
+
+}
+.join__button-text {
+    padding-left: 10px;
+    font-family: "Work Sans";
+    font-weight: 600;
+    font-size: 16px;
+    color: #fff;
+}
+
+/* -----------FOOTER------------ */
+
+.footer {
+
+
+}
+.footer .container {
+    margin-left: 160px;
+}
+.footer__up {
+    display: flex;
+    /* gap: 60px;
+    justify-content: space-between; */
+
+}
+.marketplace {
+    margin-right: 125px;
+}
+.marketplace__header {
+    display: flex;
+
+}
+.marketplace__header-icon{
+    padding-right: 17px;
+
+}
+.marketplace__title, .explore__title, .join__title  {
+    font-family: "Space Mono";
+    font-weight: 700;
+    font-size: 20px;
+    text-transform: capitalize;
+    color: #fff;
+}
+.marketplace__content-text {
+    display: flex;
+    flex-direction: column;
+    padding-top: 30px;
+}
+.marketplace__content-p, .marketplace__content-p2, .explore__items, .join__text, .footer__down-p  {
+    font-family: "Work Sans";
+    font-weight: 400;
+    font-size: 16px;
+    color: #CCCCCC;
+}
+.marketplace__content-p2 {
+    padding-top: 20px;
+    padding-bottom: 15px;
+}
+.marketplace__content-socials {
+    display: flex;
+    gap: 10px;
+}
+.socials__1 {
+}
+.explore {
+    margin-right: 170px;
+}
+.explore__title {
+    padding-bottom: 25px;
+
+}
+.explore__items {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.explore__item {
+}
+.join {
+
+}
+.join__title {
+    padding-bottom: 25px;
+}
+.join__content {
+    display: flex;
+    flex-direction: column;
+    
+}
+.join__text {
+    padding-bottom: 20px;
+}
+
+.join__btns{
+    display: flex;
+}
+
+.join__btn-white {
+    width: 420px;
+    height: 60px;
+    border-radius: 20px;
+    background-color: #fff;
+    padding-left: 30px;
+}
+
+.join__btn-purple {
+    width: 180px;
+    height: 60px;
+    background-color: #A259FF;
+    border-radius: 20px;
+    font-family: "Work Sans";
+    font-weight: 600;
+    font-size: 16px;
+    color: #ffffff;
+    margin-left: -140px;
+}
+.footer__down {
+}
+.footer__down-img {
+    padding-top: 30px;
+    padding-bottom: 20px;
+    margin-left: 30px;
+}
+.footer__down-p {
+    font-size: 12px;
+    margin-left: 30px;
+}
